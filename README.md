@@ -16,4 +16,3 @@ An indie Developer
 
 ### My waifu Shama Chan🥰🥰🥰
 <img width="256" height="256" alt="maimai__15" src="https://github.com/user-attachments/assets/ccd3dc73-e9c9-4489-a802-c362c4ea1028" />
- :)
